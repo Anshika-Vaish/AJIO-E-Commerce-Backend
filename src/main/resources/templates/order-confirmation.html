@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Order Confirmation</title>
+</head>
+
+<body>
+
+<h2>Order Confirmed</h2>
+
+<p>
+    Hi <span th:text="${customerName}"></span>,
+</p>
+
+<p>
+    Thank you for shopping with us.
+</p>
+
+<hr>
+
+<p>
+    <b>Order ID:</b>
+    <span th:text="${orderId}"></span>
+</p>
+
+<p>
+    <b>Transaction ID:</b>
+    <span th:text="${transactionId}"></span>
+</p>
+
+<p>
+    <b>Payment Status:</b>
+    <span th:text="${paymentStatus}"></span>
+</p>
+
+<p>
+    <b>Total Amount:</b>
+    ₹<span th:text="${amount}"></span>
+</p>
+
+</body>
+
+</html>
